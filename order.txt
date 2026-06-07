@@ -1,0 +1,11 @@
+YOUR ORDER
+------------------------------
+Kunafa | 3.5 EGP | 350 kcal
+------------------------------
+Subtotal: 3.50 EGP
+Calories: 350 kcal
+Discount Code: 0
+Saved: 0.00 EGP
+Final Total: 3.50 EGP
+========================================
+
